@@ -1,47 +1,45 @@
-# Hi there, I'm Hoàng Grove (Hoàng Tiền Giang) 👋
+# Hi, I'm Hoàng Tiền Giang (Hoàng Grove) 👋
 
-**AI Data Evaluator | Prompt Writer & Vietnamese Localization Specialist (EN–VI)**  
-📍 Ho Chi Minh City, Vietnam (Open to Remote Worldwide)  
-🔗 [Upwork Profile](https://www.upwork.com/freelancers/~0111548ab905584bf6) · [LinkedIn](https://www.linkedin.com/in/grove-hoang-47a748443/) · 📧 contact.grovehoang@gmail.com
+**AI Evaluator & Prompt Writer | Vietnamese Localization Specialist (EN–VI) | Google Sheets & Apps Script Automation**
 
----
+[![Upwork](https://img.shields.io/badge/Upwork-100%25%20JSS%20%7C%205.0%E2%98%85-14A800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0111548ab905584bf6)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/grove-hoang-47a748443/)
+[![Email](https://img.shields.io/badge/Email-grovehoang%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:grovehoang@gmail.com)
 
-### 🚀 About Me
-Detail-oriented **AI Data Evaluator, Prompt Writer, and Native Vietnamese Linguist** with a **BA in English Language (Business English)** and **3+ years of daily hands-on LLM & prompt iteration experience** (Gemini, Google AI, ChatGPT). 
+Combining a **BA in English Language Studies (2022–2026)**, **3+ years of daily hands-on AI & prompt design fluency** (Gemini, Google AI, ChatGPT), and native Vietnamese proficiency across **North, Central, and South accents**, I help AI labs, tech teams, and global brands improve model quality, prompt reliability, and natural Vietnamese localization.
 
-Backed by a **100% Job Success Score** and **5.0★ client ratings** across ongoing **Upwork Enterprise AI training** and independent remote contracts, I help AI teams and global brands improve model accuracy, prompt reliability, and natural Vietnamese localization.
-
----
-
-### 🎯 Core Capabilities
-
-* **Multimodal AI Evaluation & Prompt Engineering:** Designing edge-case prompts and test scenarios; conducting side-by-side evaluations across LLM, Speech-to-Speech (S2S), Text-to-Speech (TTS), and image/video outputs against strict rubrics; writing concise, evidence-backed English rationales.
-* **Vietnamese Localization, MTPE & Humanized AI Content (EN–VI / VI–EN):** Two-way translation, Linguistic QA (LQA), AI post-editing (MTPE), and source-verified fact-checking across business, tech/UI, marketing, and educational content.
-* **Audio/Video QA, Transcription & Expressive Voiceover:** Regional Vietnamese dialect comprehension & validation (**North, Central, South**), verbatim transcription with timestamps/non-speech tags, localized subtitling, and studio-grade Southern Vietnamese voice recording (**Maono PD200X**, **Audacity 48 kHz WAV**).
-* **QA & Communication Discipline:** Proactive upfront guideline & edge-case mastery, pause-on-ambiguity discipline, and structured 3-part escalation (*Decisions Made → Rationale → Next Steps*).
+- 📊 **Track Record:** **100% Job Success Score (JSS)** · **5.0★ Client Ratings** · **$800+ Total Earned** · Ongoing **Upwork Enterprise AI Training** contracts.
+- 🎙️ **Home Studio Setup:** Quiet recording space with **Maono PD200X**, critical-listening headphones, Audacity (**48 kHz WAV**), and HD on-camera readiness.
+- 🛡️ **Operating Discipline:** Strict human-only evaluation, upfront guideline & edge-case mastery, pause-on-ambiguity discipline, and structured 3-part escalation (*Decisions Made → Rationale → Next Steps*).
 
 ---
 
-### 📂 Selected Portfolio Highlights *(NDA-Compliant Workflow Showcases)*
+## 🎯 Core Focus Areas
 
-1. **Multimodal AI Evaluation: S2S, TTS, Image/Video & Prompt QA**  
-   *Rubric-based audio nativeness/intonation QA, frame-level visual verification, edge-case prompt design, and English analytical rationales.*
-2. **AI Video Content Evaluation, Regional Accent & Subtitle QA (`5.0★`)**  
-   *Multi-criteria QA across hundreds of short-form clips—classifying North, Central, South, and non-native Vietnamese accents and refining localized captions.*
-3. **AI Fact-Checking, Research & Humanized Content Writing (`5.0★`)**  
-   *Auditing LLM drafts against authoritative primary sources to eliminate hallucinations and applying human-first editing for publication-ready scripts and articles.*
-4. **Vietnamese Voice-Over & Speech Data Collection (`5.0★`)**  
-   *Clean, expressive Southern Vietnamese voice tracks recorded in a quiet home studio (Maono PD200X, 48 kHz WAV) for TTS/S2S training and media.*
-5. **AI Agent & Workflow Auditing**  
-   *Structured prompt and AI agent trajectory evaluation—optimizing multi-step inbox triage workflows with zero critical information loss.*
+- **Multimodal AI, S2S/TTS & Voice Agent Evaluation:** Side-by-side LLM rubric scoring, live conversational AI Voice Agent QA calls, speech/audio nativeness & regional accent validation (North/Central/South), image/video QA, edge-case prompt design, and concise English rationales.
+- **Vietnamese Localization, Spreadsheet/UI LQA & MTPE (EN–VI):** Audited **450+ web/app & sports UI strings** (`CLEAN / DRIFT / WRONG` verdicts), podcast dubbing LQA in Excel & Google Sheets (with basic Spanish source reference), two-way EN–VI translation, and source-verified fact-checking.
+- **Spreadsheet & Workflow Automation:** Building lightweight **Google Sheets + Apps Script** tools to automate QA filtering, status reporting, and data cleanup.
+- **Pre-Launch Manual QA & Native Voiceover:** Functional web, sign-up, and fintech payment testing (Android/PC) alongside natural Southern Vietnamese voiceover and verbatim transcription/subtitling.
 
 ---
 
-### 🎓 Education & Verified Certifications
+## 📂 Featured Portfolio (100% NDA-Compliant)
 
-* **Bachelor of Arts (BA) in English Language** — Hung Vuong University Ho Chi Minh City *(2022 – 2026)*
-* **Mastering Model Mechanics** — Mercor *(Dec 2026)* · [Verify Credential](https://work.mercor.com/learn/verify/MRC-2026-FDQLWKVR)
-* **Introduction to Agents** — Mercor *(Nov 2026)* · [Verify Credential](https://work.mercor.com/learn/verify/MRC-2026-3LEJUF7T)
-* **Certified AI Talent — AI Vetting** — micro1 *(Nov 2026)* · [Verify Credential](https://micro1-portal-data.s3.amazonaws.com/engineer-certificates/m1-1795602516-4a56686f-3c07-4eea-a65d-1fe5079b631c.jpg)
-* **Google AI Fundamentals** — Coursera / Google AI Professional Certificate *(Dec 2026)* · [Verify Badge](https://www.credly.com/badges/cfc8ea87-d858-426d-91db-01e45bbdda7a/public_url)
-* **AEO Fundamentals** — HubSpot Academy *(Oct 2026)* · [Verify Certificate](https://app-na2.hubspot.com/academy/achievements/pvy7zg7x/en/1/hoang-tien-giang/aeo-fundamentals)
+Explore my public work-sample repository 👉 **[`ai-eval-localization-portfolio`](https://github.com/HoangGrove/ai-eval-localization-portfolio)**
+
+| # | Work Sample | Focus Area |
+| :-: | :--- | :--- |
+| 1 | [LLM Side-by-Side Rubric Evaluation](https://github.com/HoangGrove/ai-eval-localization-portfolio/blob/main/01-llm-rubric-evaluation-sample.md) | AI Model Evaluation, RLHF & English Rationale |
+| 2 | [Edge-Case Prompt & Hallucination Audit](https://github.com/HoangGrove/ai-eval-localization-portfolio/blob/main/02-edge-case-prompt-testing.md) | Prompt Stress-Testing & Source-Verified Fact-Checking |
+| 3 | [EN–VI Localization & MTPE Showcase](https://github.com/HoangGrove/ai-eval-localization-portfolio/blob/main/03-en-vi-localization-mtpe-samples.md) | UI/Tech, Marketing & Subtitling Post-Editing |
+| 4 | [Google Sheets LQA Automation (`QA Tools`)](https://github.com/HoangGrove/ai-eval-localization-portfolio/tree/main/04-sheets-lqa-automation) | Google Apps Script Auto-Filtering (`To_Fix`) & `Summary` Report |
+
+---
+
+## 🏅 Verified Certifications
+
+- **Mastering Model Mechanics** — *Mercor* (Dec 2026) · [Verify](https://work.mercor.com/learn/verify/MRC-2026-FDQLWKVR)
+- **Introduction to Agents** — *Mercor* (Nov 2026) · [Verify](https://work.mercor.com/learn/verify/MRC-2026-3LEJUF7T)
+- **Certified AI Talent — AI Vetting** — *micro1* (Nov 2026) · [Verify](https://micro1-portal-data.s3.amazonaws.com/engineer-certificates/m1-1795602516-4a56686f-3c07-4eea-a65d-1fe5079b631c.jpg)
+- **Google AI Fundamentals** — *Coursera / Google AI Professional Certificate (Course 1/8)* (Dec 2026) · [Verify](https://www.credly.com/badges/cfc8ea87-d858-426d-91db-01e45bbdda7a/public_url)
+- **AEO Fundamentals** — *HubSpot Academy* (Oct 2026 – Nov 2028) · [Verify](https://app-na2.hubspot.com/academy/achievements/pvy7zg7x/en/1/hoang-tien-giang/aeo-fundamentals)
